@@ -1,0 +1,65 @@
+CREATE TABLE smart_meter_raw (
+  meter_id NUMBER,
+  usage_kwh NUMBER,
+  voltage NUMBER,
+  reading_time DATE
+);
+CREATE TABLE bad_meter_raw (
+  meter_id NUMBER,
+  usage_kwh NUMBER,
+  voltage NUMBER,
+  reading_time DATE
+);
+drop table bad_meter_raw;
+CREATE TABLE bad_meter_data (
+  meter_id NUMBER,
+  usage_kwh VARCHAR2(50),
+  voltage VARCHAR2(50),
+  reading_time VARCHAR2(50),
+  error_reason VARCHAR2(200)
+);
+CREATE TABLE stg_smart_meter (
+  meter_id NUMBER,
+  usage_kwh NUMBER,
+  voltage NUMBER,
+  reading_time DATE
+);
+select * from bad_meter_data;
+select * from smart_meter_raw
+
+CREATE TABLE daily_consumption (
+  meter_id NUMBER,
+  total_usage NUMBER,
+  reading_date DATE
+);
+
+
+INSERT INTO daily_consumption
+SELECT 
+  meter_id,
+  round(SUM(usage_kwh),0) AS total_usage,
+  TRUNC(reading_time) AS reading_date
+FROM smart_meter_raw
+GROUP BY meter_id, TRUNC(reading_time);
+
+SELECT * FROM daily_consumption;
+drop table consumption_alerts
+CREATE TABLE consumption_alerts (
+  meter_id NUMBER,
+  total_usage NUMBER,
+  reading_time DATE,
+  alert_msg VARCHAR2(100)
+);
+
+create trigger alerts as
+
+INSERT INTO consumption_alerts
+SELECT 
+  meter_id,
+  total_usage,
+  reading_time,
+  'HIGH USAGE ALERT'
+FROM daily_consumption
+WHERE total_usage > 100;
+
+SELECT * FROM consumption_alerts;

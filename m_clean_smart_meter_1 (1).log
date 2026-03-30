@@ -1,0 +1,2279 @@
+Agent Group Id: 01DLVY2500000000001I
+Agent Group Name: Akshara
+Agent Name: Hackathon
+Agent Id: 01DLVY08000000000004
+Task Name: m_clean_smart_meter
+Task Type: MTT_TEST
+Task Id: 01DLVY0Z000000000004
+Run Id: 1
+Service Id: 3438439
+Started By: 22r21a0513@mlrit.ac.in
+Run Context Type: ICS_UI
+03/30/2026 14:48:49 **** Importing Connection: Conn_01DLVY0B000000000002 ...
+03/30/2026 14:48:49 **** Importing Source Definition: HACKATHON_SMART_METER_RAW ...
+03/30/2026 14:48:49 **** Importing Target Definition: HACKATHON_SMART_METER_RAW ...
+03/30/2026 14:48:49 **** Importing Target Definition: HACKATHON_BAD_METER_DATA ...
+03/30/2026 14:48:49 **** Importing SessionConfig: default_session_config ...
+    <Warning> :  The Error Log DB Connection value should have Relational: as the prefix.
+    <Warning> :  Invalid value  for attribute Error Log DB Connection. Will use the default value 
+    Validating Source Definition  HACKATHON_SMART_METER_RAW...
+    Validating Target Definition  HACKATHON_BAD_METER_DATA...
+    Validating Target Definition  HACKATHON_SMART_METER_RAW...
+03/30/2026 14:48:49 **** Importing Mapping: Mapping0 ...
+    <Warning> :  transformation: Source - Invalid value  for attribute Output is repeatable. Will use the default value Never    [transformation< Source > ] 
+Validating transformations of mapping Mapping0...
+Validating mapping variable(s).
+03/30/2026 14:48:49 **** Importing Workflow: wf_mtt_01DLVY0Z000000000004 ...
+    <Warning> :  Invalid value None for attribute Pushdown Optimization Context. Will use the default value None     [Session< s_mtt_01DLVY0Z000000000004 > ] 
+    <Warning> :  The value entered is not a valid integer.
+    <Warning> :  Invalid value NO for attribute Fail task after wait time. Will use the default value 
+Successfully extracted session instance [s_mtt_01DLVY0Z000000000004].  Starting repository sequence id is [916308840]
+======================================================================
+DIRECTOR> VAR_27085 [2026-03-30 14:48:50.082] Parameter file [C:\Program Files\Informatica Cloud Secure Agent\apps\Data_Integration_Server\data\parameters\s_mtt_01DLVY0Z000000000004.param] is opened for [session [wf_mtt_01DLVY0Z000000000004.s_mtt_01DLVY0Z000000000004]].
+DIRECTOR> VAR_27062 [2026-03-30 14:48:50.085] Warning! Cannot find section for worklet [wf_mtt_01DLVY0Z000000000004] and folder [] in parameter file [C:\Program Files\Informatica Cloud Secure Agent\apps\Data_Integration_Server\data\parameters\s_mtt_01DLVY0Z000000000004.param].
+DIRECTOR> TM_6014 [2026-03-30 14:48:50.089] Initializing session [s_mtt_01DLVY0Z000000000004] at [Mon Mar 30 14:48:50 2026].
+DIRECTOR> TM_6683 [2026-03-30 14:48:50.090] Repository Name: [XMLRepository]
+DIRECTOR> TM_6684 [2026-03-30 14:48:50.090] Server Name: [rDTM]
+DIRECTOR> TM_6686 [2026-03-30 14:48:50.090] Folder: []
+DIRECTOR> TM_6685 [2026-03-30 14:48:50.090] Workflow: [wf_mtt_01DLVY0Z000000000004] Run Instance Name: [] Run Id: [0]
+DIRECTOR> TM_6992 [2026-03-30 14:48:50.090] Operating System Type [NT]
+DIRECTOR> TM_6101 [2026-03-30 14:48:50.091] Mapping name: Mapping0.
+DIRECTOR> TM_6964 [2026-03-30 14:48:50.095] Date format for the Session is [MM/DD/YYYY HH24:MI:SS.US]
+DIRECTOR> TM_6703 [2026-03-30 14:48:50.097] Session [s_mtt_01DLVY0Z000000000004] is run by 64-bit Integration Service  [], version [10.2.0 HotFix2], build [0321].
+MANAGER> PETL_24091 [2026-03-30 14:48:51.527] Thread [MANAGER] has the ID [1].
+MANAGER> PETL_24058 [2026-03-30 14:48:51.527] Running Partition Group [1].
+MANAGER> PETL_24000 [2026-03-30 14:48:51.529] Parallel Pipeline Engine initializing.
+MONITOR> PETL_24091 [2026-03-30 14:48:51.531] Thread [MONITOR] has the ID [2].
+MANAGER> PETL_24001 [2026-03-30 14:48:51.532] Parallel Pipeline Engine running.
+MANAGER> PETL_24003 [2026-03-30 14:48:51.532] Initializing session run.
+MAPPING> PETL_24091 [2026-03-30 14:48:51.533] Thread [MAPPING] has the ID [3].
+MAPPING> CMN_1569 [2026-03-30 14:48:51.545] Server Mode: [UNICODE]
+MAPPING> CMN_1570 [2026-03-30 14:48:51.545] Server Code page: [MS Windows Latin 1 (ANSI), superset of Latin1]
+MAPPING> TM_6151 [2026-03-30 14:48:51.545] The session sort order is [Binary].
+MAPPING> TM_6185 [2026-03-30 14:48:51.545] Warning. Code page validation is disabled in this session.
+MAPPING> CMN_65109 [2026-03-30 14:48:51.545] Current Timezone:[UTC +5:30]
+MAPPING> CMN_65111 [2026-03-30 14:48:51.545] Current Process ID:[16140]
+MAPPING> TM_6155 [2026-03-30 14:48:51.545] Using HIGH precision processing.
+MAPPING> TM_6180 [2026-03-30 14:48:51.545] Deadlock retry logic will not be implemented.
+MAPPING> TM_6187 [2026-03-30 14:48:51.545] Session target-based commit interval is [10000].
+MAPPING> TM_6307 [2026-03-30 14:48:51.551] DTM error log disabled. 
+MAPPING> TE_7022 [2026-03-30 14:48:51.557] TShmWriter: Initialized
+MAPPING> TM_6007 [2026-03-30 14:48:51.578] DTM initialized successfully for session [s_mtt_01DLVY0Z000000000004]
+DIRECTOR> PETL_24033 [2026-03-30 14:48:51.830] All DTM Connection Info: [<NONE>].
+MANAGER> PETL_24004 [2026-03-30 14:48:51.830] Starting pre-session tasks. : (Mon Mar 30 14:48:51 2026)
+PRE-SESS> PETL_24091 [2026-03-30 14:48:51.832] Thread [PRE-SESS] has the ID [4].
+MANAGER> PETL_24027 [2026-03-30 14:48:52.078] Pre-session task completed successfully. : (Mon Mar 30 14:48:52 2026)
+DIRECTOR> PETL_24006 [2026-03-30 14:48:52.078] Starting data movement.
+MAPPING> TM_6660 [2026-03-30 14:48:52.079] Total Buffer Pool size is 2232960 bytes and Block size is 80480 bytes.
+READER_1_1_1> PETL_24091 [2026-03-30 14:48:52.083] Thread [READER_1_1_1] has the ID [5].
+READER_1_1_1> DBG_21438 [2026-03-30 14:48:52.149] Reader: Source is [odbc://dbtype=Oracle;host=localhost;port=1521;database=XE], Type [ODBC], User [hackathon]
+READER_1_1_1> BLKR_16051 [2026-03-30 14:48:52.222] Source database connection [Conn_01DLVY0B000000000002] code page: [UTF-8 encoding of Unicode]
+READER_1_1_1> CMN_1021 [2026-03-30 14:48:53.104] Database driver event...
+CMN_1021 [Reading driver properties from : C:\Program Files\Informatica Cloud Secure Agent\apps\Data_Integration_Server\75.0.1.1\ICS\main\bin\rdtm/../../../../drivers/driver.properties
+DTM flag to determine driver name is not found hence default to [DataDirect CLOSED 8.0 Oracle Wire Protocol for Informatica - BASE] driver.
+ODBC Event Using array fetches.
+ODBC Event Using Single Row Inserts. connect string = [Driver=DataDirect CLOSED 8.0 Oracle Wire Protocol for Informatica - BASE;Host=localhost;ServiceName=XE;Port=1521;UID=hackathon;AS=6000000;EBL=0;ENS=1;IACP=4;ETWT=1;WorkArounds2=2;EnableEmptyLobs=1]. userid = [hackathon]
+ODBC Version:	03.80.0000
+.
+DBMS Name:	Oracle
+.
+DBMS Version:	11.02.0000 Oracle 11.2.0.2.0
+.
+Driver Name:	dwora28.dll
+.
+Driver Version:	08.02.3072 (B1917, U1723)
+.
+Driver ODBC Version:	03.52
+.]
+
+READER_1_1_1> BLKR_16003 [2026-03-30 14:48:53.104] Initialization completed successfully.
+TRANSF_1_1_1> PETL_24091 [2026-03-30 14:48:53.105] Thread [TRANSF_1_1_1] has the ID [6].
+WRITER_1_*_1> PETL_24091 [2026-03-30 14:48:53.106] Thread [WRITER_1_*_1] has the ID [7].
+WRITER_1_*_1> WRT_8147 [2026-03-30 14:48:53.108] Writer: Target is Database [odbc://dbtype=Oracle;host=localhost;port=1521;database=XE], Type [ODBC], User [hackathon], Bulk Mode [OFF]
+WRITER_1_*_1> CMN_1021 [2026-03-30 14:48:53.138] Database driver event...
+CMN_1021 [Reading driver properties from : C:\Program Files\Informatica Cloud Secure Agent\apps\Data_Integration_Server\75.0.1.1\ICS\main\bin\rdtm/../../../../drivers/driver.properties
+DTM flag to determine driver name is not found hence default to [DataDirect CLOSED 8.0 Oracle Wire Protocol for Informatica - BASE] driver.
+ODBC Event Using array fetches.
+ODBC Event Using Single Row Inserts. connect string = [Driver=DataDirect CLOSED 8.0 Oracle Wire Protocol for Informatica - BASE;Host=localhost;ServiceName=XE;Port=1521;UID=hackathon;AS=6000000;EBL=0;ENS=1;IACP=4;ETWT=1;WorkArounds2=2;EnableEmptyLobs=1]. userid = [hackathon]
+ODBC Version:	03.80.0000
+.
+DBMS Name:	Oracle
+.
+DBMS Version:	11.02.0000 Oracle 11.2.0.2.0
+.
+Driver Name:	dwora28.dll
+.
+Driver Version:	08.02.3072 (B1917, U1723)
+.
+Driver ODBC Version:	03.52
+.]
+
+WRITER_1_*_1> WRT_8221 [2026-03-30 14:48:53.138] Target database connection [Conn_01DLVY0B000000000002] code page: [UTF-8 encoding of Unicode]
+WRITER_1_*_1> WRT_8461 [2026-03-30 14:48:53.143] The value of flag DTMDisablePartialEORStagingSupport is  [0].
+WRITER_1_*_1> WRT_8124 [2026-03-30 14:48:53.147] Target Table SMART_METER_RAW :SQL INSERT statement:
+INSERT INTO HACKATHON.SMART_METER_RAW(METER_ID,USAGE_KWH,VOLTAGE,READING_TIME)  VALUES ( ?, ?, ?, ?) 
+WRITER_1_*_1> WRT_8020 [2026-03-30 14:48:53.147] No column marked as primary key for table [SMART_METER_RAW]. UPDATEs Not Supported.
+WRITER_1_*_1> WRT_8147 [2026-03-30 14:48:53.165] Writer: Target is Database [odbc://dbtype=Oracle;host=localhost;port=1521;database=XE], Type [ODBC], User [hackathon], Bulk Mode [OFF]
+WRITER_1_*_1> WRT_8461 [2026-03-30 14:48:53.166] The value of flag DTMDisablePartialEORStagingSupport is  [0].
+WRITER_1_*_1> WRT_8124 [2026-03-30 14:48:53.167] Target Table BAD_METER_DATA :SQL INSERT statement:
+INSERT INTO HACKATHON.BAD_METER_DATA(METER_ID,USAGE_KWH,VOLTAGE,READING_TIME,ERROR_REASON)  VALUES ( ?, ?, ?, ?, ?) 
+WRITER_1_*_1> WRT_8020 [2026-03-30 14:48:53.167] No column marked as primary key for table [BAD_METER_DATA]. UPDATEs Not Supported.
+WRITER_1_*_1> WRT_8270 [2026-03-30 14:48:53.167] Target connection group #1 consists of target(s) [SMART_METER_RAW, BAD_METER_DATA]
+WRITER_1_*_1> WRT_8003 [2026-03-30 14:48:53.167] Writer initialization complete.
+READER_1_1_1> BLKR_16007 [2026-03-30 14:48:53.168] Reader run started.
+WRITER_1_*_1> WRT_8005 [2026-03-30 14:48:53.168] Writer run started.
+WRITER_1_*_1> WRT_8158 [2026-03-30 14:48:53.168] 
+
+*****START LOAD SESSION*****
+
+Load Start Time: Mon Mar 30 14:48:52 2026
+
+Target tables:
+
+     SMART_METER_RAW
+     BAD_METER_DATA
+
+
+READER_1_1_1> RR_4010 [2026-03-30 14:48:53.168] SQ instance [Source] SQL Query [SELECT HACKATHON.SMART_METER_RAW.METER_ID, HACKATHON.SMART_METER_RAW.USAGE_KWH, HACKATHON.SMART_METER_RAW.VOLTAGE, HACKATHON.SMART_METER_RAW.READING_TIME FROM HACKATHON.SMART_METER_RAW]
+READER_1_1_1> RR_4049 [2026-03-30 14:48:53.169] SQL Query issued to database : (Mon Mar 30 14:48:53 2026)
+READER_1_1_1> RR_4050 [2026-03-30 14:48:53.315] First row returned from database to reader : (Mon Mar 30 14:48:53 2026)
+WRITER_1_*_1> WRT_8167 [2026-03-30 14:48:53.364] Start loading table [SMART_METER_RAW] at: Mon Mar 30 14:48:52 2026
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:48:55.570] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:48:54 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 11072      Applied: 11072      Rejected: 0          Affected: 11072     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:48:57.629] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:48:57 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 22144      Applied: 22144      Rejected: 0          Affected: 22144     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:48:59.657] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:48:59 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 33216      Applied: 33216      Rejected: 0          Affected: 33216     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:01.593] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:00 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 44288      Applied: 44288      Rejected: 0          Affected: 44288     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:03.597] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:02 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 55360      Applied: 55360      Rejected: 0          Affected: 55360     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:05.871] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:05 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 66432      Applied: 66432      Rejected: 0          Affected: 66432     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:07.904] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:07 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 77504      Applied: 77504      Rejected: 0          Affected: 77504     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:09.893] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:09 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 88576      Applied: 88576      Rejected: 0          Affected: 88576     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:11.823] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:11 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 99648      Applied: 99648      Rejected: 0          Affected: 99648     
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:13.787] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:13 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 110720     Applied: 110720     Rejected: 0          Affected: 110720    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:15.770] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:14 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 121792     Applied: 121792     Rejected: 0          Affected: 121792    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:17.712] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:16 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 132864     Applied: 132864     Rejected: 0          Affected: 132864    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:19.844] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:19 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 143936     Applied: 143936     Rejected: 0          Affected: 143936    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:21.862] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:21 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 155008     Applied: 155008     Rejected: 0          Affected: 155008    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:23.815] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:22 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 166080     Applied: 166080     Rejected: 0          Affected: 166080    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:25.730] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:24 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 177152     Applied: 177152     Rejected: 0          Affected: 177152    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:27.684] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:26 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 188224     Applied: 188224     Rejected: 0          Affected: 188224    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:29.585] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:28 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 199296     Applied: 199296     Rejected: 0          Affected: 199296    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:31.672] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:30 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 210368     Applied: 210368     Rejected: 0          Affected: 210368    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:33.592] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:32 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 221440     Applied: 221440     Rejected: 0          Affected: 221440    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:35.632] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:34 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 232512     Applied: 232512     Rejected: 0          Affected: 232512    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:37.599] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:36 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 243584     Applied: 243584     Rejected: 0          Affected: 243584    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:39.493] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:39 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 254656     Applied: 254656     Rejected: 0          Affected: 254656    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:41.569] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:41 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 265728     Applied: 265728     Rejected: 0          Affected: 265728    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:43.755] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:43 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 276800     Applied: 276800     Rejected: 0          Affected: 276800    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:45.991] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:45 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 287872     Applied: 287872     Rejected: 0          Affected: 287872    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:48.477] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:48 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 298944     Applied: 298944     Rejected: 0          Affected: 298944    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:50.907] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:50 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 310016     Applied: 310016     Rejected: 0          Affected: 310016    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:53.063] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:52 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 321088     Applied: 321088     Rejected: 0          Affected: 321088    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:55.001] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:54 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 332160     Applied: 332160     Rejected: 0          Affected: 332160    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:56.922] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:56 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 343232     Applied: 343232     Rejected: 0          Affected: 343232    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:49:58.945] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:49:58 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 354304     Applied: 354304     Rejected: 0          Affected: 354304    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:00.980] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:00 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 365376     Applied: 365376     Rejected: 0          Affected: 365376    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:03.116] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:02 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 376448     Applied: 376448     Rejected: 0          Affected: 376448    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:05.144] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:04 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 387520     Applied: 387520     Rejected: 0          Affected: 387520    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:07.113] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:06 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 398592     Applied: 398592     Rejected: 0          Affected: 398592    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:09.334] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:08 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 409664     Applied: 409664     Rejected: 0          Affected: 409664    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:11.307] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:10 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 420736     Applied: 420736     Rejected: 0          Affected: 420736    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:13.269] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:12 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 431808     Applied: 431808     Rejected: 0          Affected: 431808    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:15.370] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:14 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 442880     Applied: 442880     Rejected: 0          Affected: 442880    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:17.323] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:16 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 453952     Applied: 453952     Rejected: 0          Affected: 453952    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:19.293] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:18 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 465024     Applied: 465024     Rejected: 0          Affected: 465024    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:21.336] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:20 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 476096     Applied: 476096     Rejected: 0          Affected: 476096    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:23.589] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:23 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 487168     Applied: 487168     Rejected: 0          Affected: 487168    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:25.622] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:25 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 498240     Applied: 498240     Rejected: 0          Affected: 498240    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:27.649] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:27 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 509312     Applied: 509312     Rejected: 0          Affected: 509312    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:29.618] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:29 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 520384     Applied: 520384     Rejected: 0          Affected: 520384    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:31.624] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:31 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 531456     Applied: 531456     Rejected: 0          Affected: 531456    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:33.745] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:33 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 542528     Applied: 542528     Rejected: 0          Affected: 542528    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:35.809] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:35 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 553600     Applied: 553600     Rejected: 0          Affected: 553600    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:37.914] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:37 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 564672     Applied: 564672     Rejected: 0          Affected: 564672    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:40.060] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:39 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 575744     Applied: 575744     Rejected: 0          Affected: 575744    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:42.105] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:41 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 586816     Applied: 586816     Rejected: 0          Affected: 586816    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:44.226] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:43 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 597888     Applied: 597888     Rejected: 0          Affected: 597888    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:46.254] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:45 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 608960     Applied: 608960     Rejected: 0          Affected: 608960    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:48.347] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:47 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 620032     Applied: 620032     Rejected: 0          Affected: 620032    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:50.294] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:49 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 631104     Applied: 631104     Rejected: 0          Affected: 631104    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:52.403] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:51 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 642176     Applied: 642176     Rejected: 0          Affected: 642176    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:55.031] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:54 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 653248     Applied: 653248     Rejected: 0          Affected: 653248    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:57.683] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:56 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 664320     Applied: 664320     Rejected: 0          Affected: 664320    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:50:59.943] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:50:59 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 675392     Applied: 675392     Rejected: 0          Affected: 675392    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:02.318] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:01 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 686464     Applied: 686464     Rejected: 0          Affected: 686464    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:04.875] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:03 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 697536     Applied: 697536     Rejected: 0          Affected: 697536    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:07.010] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:06 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 708608     Applied: 708608     Rejected: 0          Affected: 708608    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:09.047] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:08 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 719680     Applied: 719680     Rejected: 0          Affected: 719680    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:11.164] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:10 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 730752     Applied: 730752     Rejected: 0          Affected: 730752    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:13.272] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:13 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 741824     Applied: 741824     Rejected: 0          Affected: 741824    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:15.542] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:15 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 752896     Applied: 752896     Rejected: 0          Affected: 752896    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:17.593] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:17 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 763968     Applied: 763968     Rejected: 0          Affected: 763968    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:19.497] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:19 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 775040     Applied: 775040     Rejected: 0          Affected: 775040    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:21.525] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:21 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 786112     Applied: 786112     Rejected: 0          Affected: 786112    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:23.508] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:23 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 797184     Applied: 797184     Rejected: 0          Affected: 797184    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:25.807] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:25 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 808256     Applied: 808256     Rejected: 0          Affected: 808256    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:27.853] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:27 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 819328     Applied: 819328     Rejected: 0          Affected: 819328    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:29.767] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:29 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 830400     Applied: 830400     Rejected: 0          Affected: 830400    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:31.686] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:31 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 841472     Applied: 841472     Rejected: 0          Affected: 841472    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:33.578] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:33 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 852544     Applied: 852544     Rejected: 0          Affected: 852544    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:35.573] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:35 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 863616     Applied: 863616     Rejected: 0          Affected: 863616    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:37.547] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:37 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 874688     Applied: 874688     Rejected: 0          Affected: 874688    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:39.562] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:39 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 885760     Applied: 885760     Rejected: 0          Affected: 885760    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:41.568] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:41 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 896832     Applied: 896832     Rejected: 0          Affected: 896832    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:43.539] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:43 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 907904     Applied: 907904     Rejected: 0          Affected: 907904    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:45.475] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:45 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 918976     Applied: 918976     Rejected: 0          Affected: 918976    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:47.421] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:47 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 930048     Applied: 930048     Rejected: 0          Affected: 930048    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:49.480] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:49 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 941120     Applied: 941120     Rejected: 0          Affected: 941120    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:51.496] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:51 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 952192     Applied: 952192     Rejected: 0          Affected: 952192    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:53.492] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:53 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 963264     Applied: 963264     Rejected: 0          Affected: 963264    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:55.470] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:55 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 974336     Applied: 974336     Rejected: 0          Affected: 974336    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:57.438] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:56 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 985408     Applied: 985408     Rejected: 0          Affected: 985408    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:51:59.706] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:51:59 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 996480     Applied: 996480     Rejected: 0          Affected: 996480    
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:01.712] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:01 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1007552    Applied: 1007552    Rejected: 0          Affected: 1007552   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:03.721] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:03 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1018624    Applied: 1018624    Rejected: 0          Affected: 1018624   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:05.682] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:05 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1029696    Applied: 1029696    Rejected: 0          Affected: 1029696   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:08.044] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:07 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1040768    Applied: 1040768    Rejected: 0          Affected: 1040768   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:10.338] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:09 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1051840    Applied: 1051840    Rejected: 0          Affected: 1051840   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:12.667] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:12 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1062912    Applied: 1062912    Rejected: 0          Affected: 1062912   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:15.315] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:14 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1073984    Applied: 1073984    Rejected: 0          Affected: 1073984   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:17.808] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:17 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1085056    Applied: 1085056    Rejected: 0          Affected: 1085056   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:20.006] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:19 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1096128    Applied: 1096128    Rejected: 0          Affected: 1096128   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:22.191] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:21 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1107200    Applied: 1107200    Rejected: 0          Affected: 1107200   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:24.278] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:23 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1118272    Applied: 1118272    Rejected: 0          Affected: 1118272   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:26.369] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:25 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1129344    Applied: 1129344    Rejected: 0          Affected: 1129344   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:28.522] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:27 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1140416    Applied: 1140416    Rejected: 0          Affected: 1140416   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:30.746] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:29 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1151488    Applied: 1151488    Rejected: 0          Affected: 1151488   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:32.795] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:31 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1162560    Applied: 1162560    Rejected: 0          Affected: 1162560   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:34.800] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:33 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1173632    Applied: 1173632    Rejected: 0          Affected: 1173632   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:36.874] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:36 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1184704    Applied: 1184704    Rejected: 0          Affected: 1184704   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:38.865] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:37 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1195776    Applied: 1195776    Rejected: 0          Affected: 1195776   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:40.825] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:39 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1206848    Applied: 1206848    Rejected: 0          Affected: 1206848   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:42.716] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:41 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1217920    Applied: 1217920    Rejected: 0          Affected: 1217920   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:44.636] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:43 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1228992    Applied: 1228992    Rejected: 0          Affected: 1228992   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:46.520] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:45 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1240064    Applied: 1240064    Rejected: 0          Affected: 1240064   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:48.466] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:47 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1251136    Applied: 1251136    Rejected: 0          Affected: 1251136   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:50.522] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:50 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1262208    Applied: 1262208    Rejected: 0          Affected: 1262208   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:52.611] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:52 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1273280    Applied: 1273280    Rejected: 0          Affected: 1273280   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:54.826] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:54 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1284352    Applied: 1284352    Rejected: 0          Affected: 1284352   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:56.850] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:56 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1295424    Applied: 1295424    Rejected: 0          Affected: 1295424   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:52:58.891] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:52:58 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1306496    Applied: 1306496    Rejected: 0          Affected: 1306496   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:00.962] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:00 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1317568    Applied: 1317568    Rejected: 0          Affected: 1317568   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:02.960] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:02 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1328640    Applied: 1328640    Rejected: 0          Affected: 1328640   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:05.341] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:05 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1339712    Applied: 1339712    Rejected: 0          Affected: 1339712   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:07.533] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:07 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1350784    Applied: 1350784    Rejected: 0          Affected: 1350784   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:09.706] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:09 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1361856    Applied: 1361856    Rejected: 0          Affected: 1361856   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:11.674] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:11 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1372928    Applied: 1372928    Rejected: 0          Affected: 1372928   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:13.570] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:13 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1384000    Applied: 1384000    Rejected: 0          Affected: 1384000   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:15.508] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:15 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1395072    Applied: 1395072    Rejected: 0          Affected: 1395072   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:17.391] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:17 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1406144    Applied: 1406144    Rejected: 0          Affected: 1406144   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:19.645] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:19 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1417216    Applied: 1417216    Rejected: 0          Affected: 1417216   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:21.932] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:21 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1428288    Applied: 1428288    Rejected: 0          Affected: 1428288   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:24.390] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:24 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1439360    Applied: 1439360    Rejected: 0          Affected: 1439360   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:26.517] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:26 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1450432    Applied: 1450432    Rejected: 0          Affected: 1450432   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:28.681] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:28 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1461504    Applied: 1461504    Rejected: 0          Affected: 1461504   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:30.667] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:30 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1472576    Applied: 1472576    Rejected: 0          Affected: 1472576   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:32.771] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:32 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1483648    Applied: 1483648    Rejected: 0          Affected: 1483648   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:34.725] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:34 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1494720    Applied: 1494720    Rejected: 0          Affected: 1494720   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:36.717] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:36 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1505792    Applied: 1505792    Rejected: 0          Affected: 1505792   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:38.658] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:38 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1516864    Applied: 1516864    Rejected: 0          Affected: 1516864   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:40.612] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:40 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1527936    Applied: 1527936    Rejected: 0          Affected: 1527936   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:42.619] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:42 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1539008    Applied: 1539008    Rejected: 0          Affected: 1539008   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:44.499] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:43 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1550080    Applied: 1550080    Rejected: 0          Affected: 1550080   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:46.516] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:45 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1561152    Applied: 1561152    Rejected: 0          Affected: 1561152   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:48.678] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:48 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1572224    Applied: 1572224    Rejected: 0          Affected: 1572224   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:50.555] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:49 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1583296    Applied: 1583296    Rejected: 0          Affected: 1583296   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:52.496] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:51 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1594368    Applied: 1594368    Rejected: 0          Affected: 1594368   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:54.444] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:53 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1605440    Applied: 1605440    Rejected: 0          Affected: 1605440   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:56.436] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:55 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1616512    Applied: 1616512    Rejected: 0          Affected: 1616512   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:53:58.392] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:57 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1627584    Applied: 1627584    Rejected: 0          Affected: 1627584   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:00.471] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:53:59 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1638656    Applied: 1638656    Rejected: 0          Affected: 1638656   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:02.386] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:01 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1649728    Applied: 1649728    Rejected: 0          Affected: 1649728   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:04.272] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:03 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1660800    Applied: 1660800    Rejected: 0          Affected: 1660800   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:06.163] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:05 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1671872    Applied: 1671872    Rejected: 0          Affected: 1671872   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:08.096] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:07 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1682944    Applied: 1682944    Rejected: 0          Affected: 1682944   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:10.224] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:09 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1694016    Applied: 1694016    Rejected: 0          Affected: 1694016   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:12.371] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:11 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1705088    Applied: 1705088    Rejected: 0          Affected: 1705088   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:14.561] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:13 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1716160    Applied: 1716160    Rejected: 0          Affected: 1716160   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:16.599] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:15 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1727232    Applied: 1727232    Rejected: 0          Affected: 1727232   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:18.631] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:17 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1738304    Applied: 1738304    Rejected: 0          Affected: 1738304   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:20.761] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:19 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1749376    Applied: 1749376    Rejected: 0          Affected: 1749376   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:23.207] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:22 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1760448    Applied: 1760448    Rejected: 0          Affected: 1760448   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:25.237] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:24 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1771520    Applied: 1771520    Rejected: 0          Affected: 1771520   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:27.360] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:26 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1782592    Applied: 1782592    Rejected: 0          Affected: 1782592   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:29.518] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:28 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1793664    Applied: 1793664    Rejected: 0          Affected: 1793664   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:31.980] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:30 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1804736    Applied: 1804736    Rejected: 0          Affected: 1804736   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:34.128] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:34 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1815808    Applied: 1815808    Rejected: 0          Affected: 1815808   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:36.902] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:36 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1826880    Applied: 1826880    Rejected: 0          Affected: 1826880   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:38.992] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:38 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1837952    Applied: 1837952    Rejected: 0          Affected: 1837952   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:41.225] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:41 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1849024    Applied: 1849024    Rejected: 0          Affected: 1849024   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:43.316] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:43 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1860096    Applied: 1860096    Rejected: 0          Affected: 1860096   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:45.311] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:45 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1871168    Applied: 1871168    Rejected: 0          Affected: 1871168   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:47.189] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:47 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1882240    Applied: 1882240    Rejected: 0          Affected: 1882240   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:49.012] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:48 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1893312    Applied: 1893312    Rejected: 0          Affected: 1893312   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:50.928] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:50 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1904384    Applied: 1904384    Rejected: 0          Affected: 1904384   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:52.828] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:52 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1915456    Applied: 1915456    Rejected: 0          Affected: 1915456   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:54.875] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:54 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1926528    Applied: 1926528    Rejected: 0          Affected: 1926528   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:56.896] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:56 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1937600    Applied: 1937600    Rejected: 0          Affected: 1937600   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:54:58.822] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:54:58 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1948672    Applied: 1948672    Rejected: 0          Affected: 1948672   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:00.901] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:00 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1959744    Applied: 1959744    Rejected: 0          Affected: 1959744   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:03.141] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:02 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1970816    Applied: 1970816    Rejected: 0          Affected: 1970816   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:05.294] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:04 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1981888    Applied: 1981888    Rejected: 0          Affected: 1981888   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:07.413] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:07 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 1992960    Applied: 1992960    Rejected: 0          Affected: 1992960   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:09.550] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:09 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2004032    Applied: 2004032    Rejected: 0          Affected: 2004032   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:11.660] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:11 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2015104    Applied: 2015104    Rejected: 0          Affected: 2015104   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:13.804] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:13 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2026176    Applied: 2026176    Rejected: 0          Affected: 2026176   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:16.399] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:15 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2037248    Applied: 2037248    Rejected: 0          Affected: 2037248   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:18.646] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:18 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2048320    Applied: 2048320    Rejected: 0          Affected: 2048320   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+READER_1_1_1> BLKR_16019 [2026-03-30 14:55:20.651] Read [2089012] rows, read [0] error rows for source table [SMART_METER_RAW] instance name [HACKATHON_SMART_METER_RAW]
+READER_1_1_1> BLKR_16008 [2026-03-30 14:55:20.652] Reader run completed.
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:21.006] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:20 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2059392    Applied: 2059392    Rejected: 0          Affected: 2059392   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+TRANSF_1_1_1> DBG_21216 [2026-03-30 14:55:21.288] Finished transformations for Source Qualifier [Source]. Total errors [0] 
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:23.157] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:22 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2070464    Applied: 2070464    Rejected: 0          Affected: 2070464   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8161 [2026-03-30 14:55:25.599] 
+TARGET BASED COMMIT POINT  Mon Mar 30 14:55:25 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2081536    Applied: 2081536    Rejected: 0          Affected: 2081536   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8167 [2026-03-30 14:55:27.008] Start loading table [BAD_METER_DATA] at: Mon Mar 30 14:55:26 2026
+WRITER_1_*_1> WRT_8168 [2026-03-30 14:55:27.008] End loading table [SMART_METER_RAW] at: Mon Mar 30 14:55:26 2026
+WRITER_1_*_1> WRT_8141 [2026-03-30 14:55:27.009] 
+Commit on end-of-data  Mon Mar 30 14:55:26 2026
+===================================================
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2089012    Applied: 2089012    Rejected: 0          Affected: 2089012   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+WRITER_1_*_1> WRT_8168 [2026-03-30 14:55:27.009] End loading table [BAD_METER_DATA] at: Mon Mar 30 14:55:26 2026
+WRITER_1_*_1> WRT_8035 [2026-03-30 14:55:27.010] Load complete time: Mon Mar 30 14:55:26 2026
+
+LOAD SUMMARY
+============
+
+WRT_8036 Target: SMART_METER_RAW (Instance Name: [HACKATHON_SMART_METER_RAW])
+WRT_8038 Inserted rows - Requested: 2089012    Applied: 2089012    Rejected: 0          Affected: 2089012   
+
+WRT_8036 Target: BAD_METER_DATA (Instance Name: [HACKATHON_BAD_METER_DATA])
+WRT_8044 No data loaded for this target
+
+
+
+WRITER_1_*_1> WRT_8043 [2026-03-30 14:55:27.010] *****END LOAD SESSION*****
+WRITER_1_*_1> WRT_8006 [2026-03-30 14:55:27.016] Writer run completed.
+MANAGER> PETL_24031 [2026-03-30 14:55:27.024] 
+***** RUN INFO FOR TGT LOAD ORDER GROUP [1], CONCURRENT SET [1] *****
+Thread [READER_1_1_1] created for [the read stage] of partition point [Source] has completed.
+	Total Run Time = [387.485588] secs
+	Total Idle Time = [299.817333] secs
+	Busy Percentage = [22.624907]
+Thread [TRANSF_1_1_1] created for [the transformation stage] of partition point [Source] has completed.
+	Total Run Time = [387.973959] secs
+	Total Idle Time = [382.868793] secs
+	Busy Percentage = [1.315853]
+	Transformation-specific statistics for this thread were not accurate enough to report.
+Thread [WRITER_1_*_1] created for [the write stage] of partition point [HACKATHON_SMART_METER_RAW, HACKATHON_BAD_METER_DATA] has completed.
+	Total Run Time = [393.652937] secs
+	Total Idle Time = [0.000000] secs
+	Busy Percentage = [100.000000]
+
+MANAGER> PETL_24005 [2026-03-30 14:55:27.124] Starting post-session tasks. : (Mon Mar 30 14:55:27 2026)
+POST-SESS> PETL_24091 [2026-03-30 14:55:27.125] Thread [POST-SESS] has the ID [8].
+MANAGER> PETL_24029 [2026-03-30 14:55:27.200] Post-session task completed successfully. : (Mon Mar 30 14:55:27 2026)
+MAPPING> TM_6018 [2026-03-30 14:55:27.202] The session completed with [0] row transformation errors. 
+MANAGER> PETL_24002 [2026-03-30 14:55:27.652] Parallel Pipeline Engine finished.
+DIRECTOR> PETL_24012 [2026-03-30 14:55:27.714] Session run completed successfully.
+DIRECTOR> TM_6022 [2026-03-30 14:55:27.721] 
+
+SESSION LOAD SUMMARY
+================================================
+
+DIRECTOR> TM_6252 [2026-03-30 14:55:27.721] Source Load Summary.
+DIRECTOR> CMN_1740 [2026-03-30 14:55:27.721] Table: [Source] (Instance Name: [Source] Instance UI Name: [Source])
+	 Output Rows [2089012], Affected Rows [2089012], Applied Rows [2089012], Rejected Rows [0]
+DIRECTOR> TM_6253 [2026-03-30 14:55:27.721] Target Load Summary.
+DIRECTOR> CMN_1740 [2026-03-30 14:55:27.721] Table: [HACKATHON_SMART_METER_RAW] (Instance Name: [HACKATHON_SMART_METER_RAW] Instance UI Name: [good_data])
+	 Output Rows [2089012], Affected Rows [2089012], Applied Rows [2089012], Rejected Rows [0]
+DIRECTOR> CMN_1740 [2026-03-30 14:55:27.721] Table: [HACKATHON_BAD_METER_DATA] (Instance Name: [HACKATHON_BAD_METER_DATA] Instance UI Name: [bad_data])
+	 Output Rows [0], Affected Rows [0], Applied Rows [0], Rejected Rows [0]
+DIRECTOR> TM_6023 [2026-03-30 14:55:27.721] 
+===================================================
+
+DIRECTOR> TM_6020 [2026-03-30 14:55:27.721] Session [s_mtt_01DLVY0Z000000000004] completed at [Mon Mar 30 14:55:27 2026].
